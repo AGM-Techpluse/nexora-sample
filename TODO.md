@@ -1,0 +1,32 @@
+# NEXORA delivery outcomes
+
+- [x] **Home / flagship landing experience**
+  - Full-screen hero section featuring both supplied headphone GLB models as selectable, floating, auto-rotating interactive flagship items, kinetic headline, and a glowing “Explore Collection” CTA.
+  - Curated Bento-Grid of trending drops, limited-edition countdown timers, and interactive category portals.
+- [x] **Product catalog and advanced filtering**
+  - Responsive product grid with real-time multi-criteria filtering (Category, Price Range slider, Rating, Color/Variant swatches, In-Stock status) and sorting (Newest, Price: Low to High, Best Selling).
+  - Live predictive search bar with instant dropdown product previews.
+- [x] **Interactive product detail page**
+  - Multi-angle gallery with high-res lightbox zoom and toggleable 3D/AR preview mode.
+  - Dynamic variant selectors (size, color, edition), real-time inventory indicators, specifications accordion, and an “Add to Cart” / “Buy Now” action bar.
+- [x] **Persistent cart drawer and wishlist**
+  - Persistent glassmorphic slide-out cart drawer accessible from any page, featuring quantity steppers, item removal, promo code input, free-shipping progress bar, and real-time subtotal calculation (persisted in `localStorage`).
+  - One-click “Save to Wishlist” heart toggle with a dedicated saved-items drawer/tab.
+- [x] **Multi-step checkout and order confirmation**
+  - Clean, distraction-free multi-step checkout flow (1. Shipping Details -> 2. Delivery Method -> 3. Payment Simulation -> 4. Order Review) with real-time form validation.
+  - Interactive order confirmation screen with a generated digital receipt, tracking ID, and confetti/particle celebration animation.
+- [x] **Authentication and account dashboard**
+  - Sleek glassmorphic modal/page for Sign Up, Sign In, and Password Reset with real-time input validation and persistent session state (`localStorage`).
+  - Authenticated User Dashboard featuring Order History with status timelines, Saved Wishlist items, Saved Shipping Addresses, and Profile Settings.
+- [x] **Customer reviews and social proof**
+  - Verified buyer review carousel with star ratings, user-uploaded photo badges, and interactive helpfulness voting.
+- [x] **Responsive technology, motion, and accessibility**
+  - Built with React (Context API or Zustand for global cart, auth, and wishlist state) and styled with Tailwind CSS.
+  - Hardware-accelerated GSAP animations with ScrollTrigger and Flip, a branded loading animation, sharp route transitions, and graceful performance optimization on mobile and tablet viewports.
+  - Persistent dark/light mode toggle.
+  - Semantic HTML5 and full keyboard/screen-reader accessibility.
+- [x] **Customer-facing language and scope integrity**
+  - Customer-facing storefront contains no wording that labels the experience a demo. Checkout and auth remain simulated browser-side interactions and must not request or transmit actual payment credentials.
+- [x] **Routing and delivery plumbing**
+  - Serve a complete `/manus-routes.json` route manifest synchronized to all actual app page routes.
+  - Start the app through the managed Webdev runtime and verify the site responds over HTTP.
